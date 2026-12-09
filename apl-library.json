@@ -1,18 +1,19 @@
 {
-  "name": "astroid",
-  "version": "1.0.0",
-  "title": "مكتبة astroid للغة APL",
-  "description": "شجرة الشيفرة التجريدية. كلمات عربية للغة APL تلف حزمة astroid.",
-  "entry": "astroid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "astroid"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "astroid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-astroid"
+ "name": "astroid",
+ "version": "1.0.0",
+ "title": "مكتبة astroid للغة APL",
+ "description": "شجرة الشيفرة التجريدية. كلمات عربية للغة APL تلف حزمة astroid.",
+ "entry": "astroid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "astroid"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "astroid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-astroid",
+ "package": "astroid"
 }
